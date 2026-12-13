@@ -1,0 +1,10 @@
+/* Plain look for the preview: the platform is named in text, with no logo and no copy of its app. System fonts, nothing loaded. */
+:root {
+  --accent: #4a5b8c;
+  --bg: #ffffff;
+  --ink: #1d2230;
+  --muted: #667085;
+  --line: #dfe3ea;
+  --page: #eef1f6;
+}
+.post-head .logo { display: none; }

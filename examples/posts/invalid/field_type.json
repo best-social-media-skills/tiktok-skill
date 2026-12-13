@@ -1,0 +1,21 @@
+{
+  "text": "The cover is the third second. #bakery",
+  "media": [
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/counter.mp4",
+      "type": "video"
+    }
+  ],
+  "platform_data": {
+    "tiktok": {
+      "privacy_level": "PUBLIC_TO_EVERYONE",
+      "video_cover_timestamp_ms": "3000"
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

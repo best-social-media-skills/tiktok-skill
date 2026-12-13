@@ -1,0 +1,20 @@
+{
+  "text": "Our new menu",
+  "media": [
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/menu.png",
+      "type": "image"
+    }
+  ],
+  "platform_data": {
+    "tiktok": {
+      "privacy_level": "PUBLIC_TO_EVERYONE"
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

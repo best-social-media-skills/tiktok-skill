@@ -1,0 +1,20 @@
+{
+  "text": "A video already on the platform.",
+  "media": [
+    {
+      "source_type": "platform_attachment_id",
+      "source": "7301234567890123456",
+      "type": "video"
+    }
+  ],
+  "platform_data": {
+    "tiktok": {
+      "privacy_level": "PUBLIC_TO_EVERYONE"
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

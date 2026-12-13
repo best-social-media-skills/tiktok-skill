@@ -1,0 +1,30 @@
+{
+  "text": "Three ways to keep sourdough fresh for five days, and the one mistake that makes it go stale overnight",
+  "media": [
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/step-1.jpg",
+      "type": "image"
+    },
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/step-2.jpg",
+      "type": "image"
+    },
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/step-3.jpg",
+      "type": "image"
+    }
+  ],
+  "platform_data": {
+    "tiktok": {
+      "privacy_level": "PUBLIC_TO_EVERYONE"
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

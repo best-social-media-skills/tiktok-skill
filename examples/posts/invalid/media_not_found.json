@@ -1,0 +1,19 @@
+{
+  "text": "A local video that is not there.",
+  "media": [
+    {
+      "source_type": "url",
+      "source": "videos/missing.mp4"
+    }
+  ],
+  "platform_data": {
+    "tiktok": {
+      "privacy_level": "PUBLIC_TO_EVERYONE"
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

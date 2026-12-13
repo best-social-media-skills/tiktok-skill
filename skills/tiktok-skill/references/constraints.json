@@ -1,0 +1,106 @@
+{
+  "platform": "tiktok",
+  "platform_name": "TikTok",
+  "source": {
+    "api": "GET /v1/posts/validate",
+    "fetched_at": "2026-12-13"
+  },
+  "constraints": {
+    "text": {
+      "max_length": 2200,
+      "counting_mode": "utf16",
+      "max_hashtags": 0,
+      "max_mentions": 0,
+      "photo_max_length": 90
+    },
+    "media": {
+      "supported_image_types": [
+        "image/jpeg",
+        "image/webp"
+      ],
+      "max_image_size_bytes": 20971520,
+      "supported_video_types": [
+        "video/mp4",
+        "video/quicktime",
+        "video/webm"
+      ],
+      "max_video_size_bytes": 4294967296,
+      "min_video_duration_sec": 3
+    },
+    "carousel": {
+      "supported": true,
+      "min_items": 2,
+      "max_items": 35,
+      "allow_video": false,
+      "images_only": false,
+      "photos_only": true
+    },
+    "scheduling": {
+      "supported": true,
+      "mode": "server_side"
+    },
+    "supports_platform_attachment_id": false,
+    "supports_mixed_media": false
+  },
+  "local": {
+    "formats": {
+      "inbox-photo": { "when": [{ "platform_data.post_mode": "inbox", "platform_data.media_type": "photo" }, { "platform_data.post_mode": "inbox", "platform_data.media_type": null, "media": { "kind": "image" } }], "media": { "kind": "image", "min": 1, "max": 35 }, "crop_aspect_ratio": 0.5625 },
+      "inbox-video": { "when": { "platform_data.post_mode": "inbox" }, "media": { "kind": "video", "min": 1, "max": 1 }, "crop_aspect_ratio": 0.5625 },
+      "photo": { "when": [{ "platform_data.media_type": "photo" }, { "platform_data.media_type": null, "media": { "kind": "image" } }], "media": { "kind": "image", "min": 1, "max": 35 }, "crop_aspect_ratio": 0.5625 },
+      "video": { "media": { "kind": "video", "min": 1, "max": 1 }, "crop_aspect_ratio": 0.5625 }
+    },
+    "fields": {
+      "text": [
+        { "when": { "format": ["photo", "inbox-photo"] }, "max_length": 90 },
+        { "when": { "format": "inbox-video" }, "ignored": true }
+      ],
+      "title": { "ignored": true },
+      "first_comment": { "ignored": true },
+      "platform_data.media_type": { "type": "string", "values": ["video", "photo"] },
+      "platform_data.post_mode": { "type": "string", "values": ["direct", "inbox"] },
+      "platform_data.privacy_level": [
+        { "type": "string", "values": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "FOLLOWER_OF_CREATOR", "SELF_ONLY"] },
+        { "when": { "format": "photo" }, "required": true },
+        { "when": { "platform_data.brand_content_toggle": true }, "values": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "FOLLOWER_OF_CREATOR"] },
+        { "when": { "format": ["inbox-video", "inbox-photo"] }, "ignored": true }
+      ],
+      "platform_data.description": [
+        { "type": "string", "max_length": 4000 },
+        { "when": { "format": ["video", "inbox-video"] }, "ignored": true }
+      ],
+      "platform_data.disable_comment": [
+        { "type": "boolean" },
+        { "when": { "format": ["inbox-video", "inbox-photo"] }, "ignored": true }
+      ],
+      "platform_data.disable_duet": [
+        { "type": "boolean" },
+        { "when": { "format": ["photo", "inbox-video", "inbox-photo"] }, "ignored": true }
+      ],
+      "platform_data.disable_stitch": [
+        { "type": "boolean" },
+        { "when": { "format": ["photo", "inbox-video", "inbox-photo"] }, "ignored": true }
+      ],
+      "platform_data.brand_content_toggle": [
+        { "type": "boolean" },
+        { "when": { "format": ["inbox-video", "inbox-photo"] }, "ignored": true }
+      ],
+      "platform_data.brand_organic_toggle": [
+        { "type": "boolean" },
+        { "when": { "format": ["inbox-video", "inbox-photo"] }, "ignored": true }
+      ],
+      "platform_data.is_aigc": [
+        { "type": "boolean" },
+        { "when": { "format": ["photo", "inbox-video", "inbox-photo"] }, "ignored": true }
+      ],
+      "platform_data.video_cover_timestamp_ms": [
+        { "type": "integer", "only": { "format": "video" } },
+        { "when": { "format": ["inbox-video", "inbox-photo"] }, "ignored": true }
+      ],
+      "platform_data.photo_cover_index": { "type": "integer", "only": { "format": ["photo", "inbox-photo"] } },
+      "platform_data.auto_add_music": [
+        { "type": "boolean", "only": { "format": "photo" } },
+        { "when": { "format": ["inbox-video", "inbox-photo"] }, "ignored": true }
+      ]
+    }
+  }
+}

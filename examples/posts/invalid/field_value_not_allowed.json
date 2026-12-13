@@ -1,0 +1,21 @@
+{
+  "text": "Our spring box, made with a paid partner. #bakery",
+  "media": [
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/counter.mp4",
+      "type": "video"
+    }
+  ],
+  "platform_data": {
+    "tiktok": {
+      "privacy_level": "SELF_ONLY",
+      "brand_content_toggle": true
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

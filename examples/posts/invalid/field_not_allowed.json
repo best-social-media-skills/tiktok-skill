@@ -1,0 +1,31 @@
+{
+  "text": "3 steps to a croissant",
+  "media": [
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/step-1.jpg",
+      "type": "image"
+    },
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/step-2.jpg",
+      "type": "image"
+    },
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/step-3.jpg",
+      "type": "image"
+    }
+  ],
+  "platform_data": {
+    "tiktok": {
+      "privacy_level": "PUBLIC_TO_EVERYONE",
+      "video_cover_timestamp_ms": 1500
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

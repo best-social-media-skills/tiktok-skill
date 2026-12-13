@@ -1,0 +1,31 @@
+{
+  "text": "Saturday market, stall by stall",
+  "media": [
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/step-1.jpg",
+      "type": "image"
+    },
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/step-2.jpg",
+      "type": "image"
+    },
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/step-3.jpg",
+      "type": "image"
+    }
+  ],
+  "platform_data": {
+    "tiktok": {
+      "privacy_level": "PUBLIC_TO_EVERYONE",
+      "description": "Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers. Our market opens every Saturday morning with local makers, bakers and growers."
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

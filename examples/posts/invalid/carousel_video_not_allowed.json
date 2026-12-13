@@ -1,0 +1,30 @@
+{
+  "text": "The counter, in photos and on video",
+  "media": [
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/step-1.jpg",
+      "type": "image"
+    },
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/step-2.jpg",
+      "type": "image"
+    },
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/counter.mp4",
+      "type": "video"
+    }
+  ],
+  "platform_data": {
+    "tiktok": {
+      "privacy_level": "PUBLIC_TO_EVERYONE"
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

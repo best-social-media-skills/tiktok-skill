@@ -1,0 +1,10 @@
+{
+  "name": "tiktok-skill",
+  "version": "0.1.0",
+  "description": "Writes, checks offline, previews and publishes TikTok videos, photo carousels and in-app drafts through SocialAPI.",
+  "mcpServers": {
+    "socialapi": {
+      "httpUrl": "https://api.social-api.ai/mcp"
+    }
+  }
+}

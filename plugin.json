@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tiktok-skill",
+  "version": "0.1.0",
+  "description": "Writes, checks offline, previews and publishes TikTok videos, photo carousels and in-app drafts through SocialAPI.",
+  "author": {
+    "name": "SocialAPI",
+    "url": "https://social-api.ai"
+  },
+  "homepage": "https://github.com/best-social-media-skills/tiktok-skill",
+  "repository": "https://github.com/best-social-media-skills/tiktok-skill",
+  "license": "MIT",
+  "keywords": [
+    "social media",
+    "tiktok",
+    "tiktok video",
+    "photo carousel",
+    "captions",
+    "hooks",
+    "socialapi",
+    "publishing",
+    "scheduling"
+  ]
+}

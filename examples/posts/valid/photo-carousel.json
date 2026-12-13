@@ -1,0 +1,39 @@
+{
+  "text": "3 ways to keep sourdough fresh",
+  "media": [
+    {
+      "source_type": "media_id",
+      "source": "3f2a3a05-6c1e-4b7d-9a52-8d3c5e7f6d3b",
+      "type": "image"
+    },
+    {
+      "source_type": "media_id",
+      "source": "3f2a4d5c-6c1e-4b7d-9a52-8d3c5e7f91a4",
+      "type": "image"
+    },
+    {
+      "source_type": "media_id",
+      "source": "3f2a60b3-6c1e-4b7d-9a52-8d3c5e7fb60d",
+      "type": "image"
+    },
+    {
+      "source_type": "media_id",
+      "source": "3f2a740a-6c1e-4b7d-9a52-8d3c5e7fda76",
+      "type": "image"
+    }
+  ],
+  "platform_data": {
+    "tiktok": {
+      "privacy_level": "PUBLIC_TO_EVERYONE",
+      "description": "Sourdough going stale by day two? Swipe for three ways to store it, and save this for your next loaf. #sourdough #bakingtips",
+      "disable_comment": false,
+      "photo_cover_index": 0
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ],
+  "queue_id": "default"
+}

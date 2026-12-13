@@ -1,0 +1,26 @@
+{
+  "text": "The new patisserie counter, shelf by shelf",
+  "media": [
+    {
+      "source_type": "media_id",
+      "source": "3f2a9ab8-6c1e-4b7d-9a52-8d3c5e802348",
+      "type": "image"
+    },
+    {
+      "source_type": "media_id",
+      "source": "3f2aae0f-6c1e-4b7d-9a52-8d3c5e8047b1",
+      "type": "image"
+    }
+  ],
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID",
+      "platform_data": {
+        "post_mode": "inbox",
+        "media_type": "photo",
+        "description": "Six shelves, one baker, 4am. Which one first? #patisserie"
+      }
+    }
+  ],
+  "publish_now": true
+}

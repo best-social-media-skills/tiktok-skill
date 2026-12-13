@@ -1,0 +1,21 @@
+{
+  "text": "Doors open at 7am.",
+  "media": [
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/counter.mp4",
+      "type": "video"
+    }
+  ],
+  "platform_data": {
+    "tiktok": {
+      "privacy_level": "PUBLIC_TO_EVERYONE"
+    }
+  },
+  "scheduled_at": "next Tuesday 9am",
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

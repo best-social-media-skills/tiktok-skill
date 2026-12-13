@@ -1,0 +1,26 @@
+{
+  "text": "How we fold 200 croissants before 5am. Which step would you skip? #bakery #croissant",
+  "media": [
+    {
+      "source_type": "media_id",
+      "source": "3f2a1357-6c1e-4b7d-9a52-8d3c5e7f2469",
+      "type": "video"
+    }
+  ],
+  "platform_data": {
+    "tiktok": {
+      "privacy_level": "PUBLIC_TO_EVERYONE",
+      "disable_comment": false,
+      "disable_duet": true,
+      "disable_stitch": true,
+      "brand_organic_toggle": true,
+      "video_cover_timestamp_ms": 2000
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ],
+  "publish_now": true
+}

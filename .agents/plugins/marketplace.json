@@ -1,0 +1,20 @@
+{
+  "name": "tiktok-skill",
+  "interface": {
+    "displayName": "TikTok skill"
+  },
+  "plugins": [
+    {
+      "name": "tiktok-skill",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
